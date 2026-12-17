@@ -1,0 +1,5 @@
+### Assignments:
+When you do an assignment, start a new folder with the assignment name, i.e. '01_intro_to_python', or '02_strings', and keep all of your work inside. inside of that assignment folder, you should have all of the relevant python files, as well as a 'NOTES.md' file where you take notes on what you have learned. Note that you should try to refer to the documentation provided in the textbook and website linked in '../README.md' rather than googling or AI-ing problems when you get stuck. Learning how to read an error message and debug a program is arguably a more valuble skill nowadays than writing the code yourself.
+
+### A note on note-taking:
+As a best-practice, whenever you see something you don't understand in new material, just write it's name down in your notes. By the time you get to the end of the reading, if you cannot refer back and explain everything that you have written down, that is an indicator that you should probably go back and re-read certain sections more closely. Set up your notes in such a manner that you can use them as a reference while working through assignments/labs.
